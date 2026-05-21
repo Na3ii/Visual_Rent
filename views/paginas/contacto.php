@@ -61,4 +61,12 @@
         <input type="submit" class="formulario__submit formulario__submit--contactar" value="Enviar Mensaje">
     </form>
 </main>
-    
+<?php if(!empty($alertas['exito'])): ?>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+        'event': 'form_submission_success',
+        'form_type': 'contacto_cotizacion'
+    });
+</script>
+<?php endif; ?>
