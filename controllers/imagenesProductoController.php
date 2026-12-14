@@ -44,10 +44,12 @@ class imagenesProductoController {
                     }
                     $imagen->eliminar();
                 }
-                return true;
             }
 
+            return true;
         }
+
+        return false;
     }
 
     public static function crearImagenes(
